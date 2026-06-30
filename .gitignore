@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+*.log
+dev-dist
+_writetest.txt
+
+# Variables d'environnement (clés Supabase) — ne jamais committer
+.env
+.env.*
+!.env.example
